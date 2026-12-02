@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaMax",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaMax",
@@ -13,7 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.6.2"),
+        .package(url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git", exact: "13.7.0"),
     ],
     targets: [
         .target(
@@ -26,8 +26,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaMax",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.4.0/AdiscopeMediaMax.zip",
-            checksum: "a85f13865b0c4bafec45ba96fb5ec5ed6c4073e98cd8bd4a61ee5b254ff7e5ee"
+            url: "https://github.com/adiscope/AdiscopeMediaMax-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaMax.xcframework.zip",
+            checksum: "352df41d579d96e041eda0be1a13517295705e568fa4cf06b1b55b59f80b402a"
         ),
     ]
 )
